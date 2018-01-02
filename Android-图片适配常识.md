@@ -1,1 +1,2 @@
-Welcome to the http-xgfe.github.io- wiki!
+相信很多Android初学者对于Android项目中的图片资源文件夹有种眼花缭乱的感觉，不知道应该用哪个文件夹来存放项目的图片资源。
+
